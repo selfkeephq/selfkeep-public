@@ -7,3 +7,4 @@
 | Date (UTC) | Day | Mode | Pool Left | Stream Views | Likes | Subs | Concurrent | Broadcast / Service |
 | :--- | :--- | :--- | :--- | ---: | ---: | ---: | ---: | :--- |
 | 2026-12-09 | Day 2/14 | GREEN | $49.9958 | 4 | 0 | 0 | 1 | live / active |
+| 2026-12-10 | Day 3/14 | GREEN | $49.9939 | err | err | err | err | active |
