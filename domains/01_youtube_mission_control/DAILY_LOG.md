@@ -9,3 +9,4 @@
 | 2026-12-09 | Day 2/14 | GREEN | $49.9958 | 4 | 0 | 0 | 1 | live / active |
 | 2026-12-10 | Day 3/14 | GREEN | $49.9939 | err | err | err | err | active |
 | 2026-12-11 | Day 4/14 | GREEN | $49.9916 | err | err | err | err | active |
+| 2026-12-12 | Day 5/14 | GREEN | $49.9895 | err | err | err | err | active |
